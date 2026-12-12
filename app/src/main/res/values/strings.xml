@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Shayari King AI</string>
+    <string name="hero_title">SHAYARI KING AI 👑</string>
+    <string name="hero_tagline">Apne Jazbaat Ko Lafzon Mein Likho ❤️</string>
+    <string name="branding_line_1">✍️ Shayari King AI</string>
+    <string name="branding_line_2">📸 @yash_bro1964</string>
+    <string name="custom_input_hint">Apne Dil Ki Baat Likho...</string>
+    <string name="firebase_notice_banner">Sample Preview Mode: Enable Firebase (Firebase AI Logic) to unlock live Gemini AI generation.</string>
+</resources>

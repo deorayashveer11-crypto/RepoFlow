@@ -1,0 +1,6 @@
+{
+  "name": "Shayari King AI",
+  "description": "Premium AI Hinglish Shayari generator with Sister, Birthday, and Custom poetry modes, image card export, favorites, and AI poet chat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
